@@ -208,6 +208,23 @@
 &lt;p&gt;前几日参加了Unite上海2024，受益颇多。本篇先就相对感兴趣的小游戏平台WebGL技术方案为引子，引出一些关于WebAssembly, IL2CPP, 以及.NET 8对Web平台支持等话题。&lt;/p&gt;</description>
     </item>
     <item>
+      <title>白色悬崖</title>
+      <link>https://pps43.github.io/posts/white_cliffs/</link>
+      <pubDate>Sun, 28 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>https://pps43.github.io/posts/white_cliffs/</guid>
+      <description>&lt;p&gt;原来人生&lt;br&gt;
+真的是一片旷野&lt;br&gt;
+旷野的尽头&lt;br&gt;
+是一段白色的悬崖&lt;/p&gt;
+&lt;p&gt;我们&lt;br&gt;
+就这样走着&lt;br&gt;
+走向那座灯塔&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;2024年4月28日，写于英国白崖&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;蓝天白云下的旷野&#34; loading=&#34;lazy&#34; src=&#34;https://pps43.github.io/posts/white_cliffs/open-fields.jpg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;海边的白色悬崖&#34; loading=&#34;lazy&#34; src=&#34;https://pps43.github.io/posts/white_cliffs/white-cliffs.jpg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;走向草坡上的灯塔&#34; loading=&#34;lazy&#34; src=&#34;https://pps43.github.io/posts/white_cliffs/lighthouse.jpg&#34;&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>带物理交互的CharacterController设计与实现</title>
       <link>https://pps43.github.io/posts/notes_on_physics_based_cct/</link>
       <pubDate>Mon, 18 Mar 2024 00:00:00 +0000</pubDate>
